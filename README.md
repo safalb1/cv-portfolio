@@ -34,8 +34,8 @@ npm run preview  # preview the production build
 
 ## Deploy to GitHub Pages
 
-The Vite `base` is preset to `/safal-portfolio/` to match
-`safalb1.github.io/safal-portfolio`. Push to a `safal-portfolio` repo and enable
+The Vite `base` is preset to `/cv-portfolio/` to match
+`safalb1.github.io/cv-portfolio`. Push to the `cv-portfolio` repo and enable
 Pages (GitHub Actions). The included workflow builds and deploys on every push
 to `main`.
 
